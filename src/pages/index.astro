@@ -3,10 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import QuoteWall from '../components/QuoteWall.astro';
 import { Image } from 'astro:assets';
 import { site, services, logoWall } from '../lib/content';
-import feature from '../assets/images/home/feature.jpg';
-import headshot from '../assets/images/headshot.jpg';
+import { getImage } from '../lib/images';
 
 const s = site();
+const feature = getImage(s.logo_wall.feature_photo);
+const headshot = getImage(s.about.headshot);
 const svc = services().services;
 const logos = logoWall();
 const words: string[] = s.hero.rotating_words ?? [];
@@ -69,7 +70,7 @@ const icons: Record<string, string> = {
           <div class="t"><Image src={l.src} alt={l.name} width={l.w * 2} style={`width:${l.w}px;height:${l.h}px`} /></div>
         ))}
         <div class="feat">
-          <Image src={feature} alt="" width={700} />
+          {feature && <Image src={feature} alt="" width={700} />}
           <div>
             <div class="num" data-count={s.logo_wall.feature_number}>{s.logo_wall.feature_number}+</div>
             <p>{s.logo_wall.feature_label}</p>
@@ -82,7 +83,7 @@ const icons: Record<string, string> = {
   <!-- About -->
   <section class="section" id="about">
     <div class="wrap about">
-      <Image class="headshot rv" src={headshot} alt="Kendra St. Cyr" width={900} />
+      {headshot && <Image class="headshot rv" src={headshot} alt="Kendra St. Cyr" width={900} />}
       <div class="rv">
         <h2 class="h2">{s.about.heading}</h2>
         <p class="lg">{s.about.intro}</p>

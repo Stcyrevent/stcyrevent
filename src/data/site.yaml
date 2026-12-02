@@ -1,10 +1,10 @@
 # ============================================
-# SITE — general info and homepage text
-# Edit the text after each colon. Keep the indentation (spaces) as is.
-# If your text contains a colon ":" wrap it in double quotes.
+# SITE — general info, homepage and contact page text
+# Edit these in the site admin (/keystatic → Home, contact & site-wide).
 # ============================================
 
 name: St. Cyr Event Co.
+logo: /images/logo.png
 email: stcyr.event.co@gmail.com
 location: Vancouver, BC — Operating across Canada
 footer_tagline: Events, expertly run.
@@ -44,19 +44,19 @@ hero:
   secondary_button: See work
 
 # Logo wall. Logos come from src/data/clients.yaml
-# Photo on the right: src/assets/images/home/feature.jpg
 logo_wall:
   heading: Trusted by corporate and nonprofit teams
   heading_soft: across Canada.
   feature_number: 95
   feature_label: events planned and delivered
+  feature_photo: /src/assets/images/site/logo_wall/feature_photo.jpg
 
-# About section. Headshot: src/assets/images/headshot.jpg
 about:
   heading: Hi, I'm Kendra.
   intro: I help organizations plan and run events that feel thoughtful, organized and true to their goals.
   experience: "For close to a decade I've worked with corporate and nonprofit teams to bring a calm, solutions-oriented approach to every engagement. Whether it's a multi-day offsite, a product launch, or a community event I offer practical support that helps teams stay focused and confident."
   story: I chose my last name, St. Cyr, as the foundation of my business because it reflects how I work. I've learned that when events are planned with sincerity and care, the quality shows, leading to better experiences, stronger relationships, and work you can truly stand behind.
+  headshot: /src/assets/images/site/about/headshot.jpg
 
 services_preview:
   heading: How I can help

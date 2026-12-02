@@ -1,31 +1,291 @@
-# ============================================
-# WORK PAGE
-#
-# PHOTOS: you don't list photos here anymore. Just upload them to
-#   src/assets/images/work/
-# and name each file like this:
-#
-#   CLIENTCODE_Event Title_SERVICE_number.jpg
-#   e.g.  PBP_Client Appreciation_FS_8.jpg
-#
-#   CLIENTCODE  from src/data/clients.yaml (PBP, SHOPIFY, EFRY …)
-#   Event Title shown as the caption
-#   SERVICE     FS = Full Service, PE = Pre-Event, OS = On-Site, VC = Virtual
-#   number      any number, just to keep file names unique
-#
-# The photo then appears in the gallery with the right caption and filters.
-# ============================================
+# WORK PAGE & GALLERY — edit these in the site admin (/keystatic → Work page & gallery).
+# projects: the gallery, in the order shown. Each photo lives in
+# src/assets/images/work/projects/<slug>/. client = a code from clients.yaml;
+# service = FS, PE, OS or VC.
 
 heading: Projects over the years
 intro: My past work reflects a focus on events that inform audiences, engage prospects, and celebrate key moments.
-
 stats:
-  - number: 95
-    label: Events delivered
-    color: yellow
-  - number: 45
-    label: Vendor contracts
-    color: pink
-  - number: 15
-    label: Sponsorships secured
-    color: lime
+- number: 95
+  label: Events delivered
+  color: yellow
+- number: 45
+  label: Vendor contracts
+  color: pink
+- number: 15
+  label: Sponsorships secured
+  color: lime
+projects:
+- id:
+    name: BCSS_Awareness Event_FS_1
+    slug: bcss-awareness-event-fs-1
+  image: /src/assets/images/work/projects/bcss-awareness-event-fs-1/image.jpeg
+  title: Awareness Event
+  client: BCSS
+  service: FS
+- id:
+    name: EFRY_Annual General Meeting_FS_1
+    slug: efry-annual-general-meeting-fs-1
+  image: /src/assets/images/work/projects/efry-annual-general-meeting-fs-1/image.jpeg
+  title: Annual General Meeting
+  client: EFRY
+  service: FS
+- id:
+    name: LBMG_Community Event_OS_1
+    slug: lbmg-community-event-os-1
+  image: /src/assets/images/work/projects/lbmg-community-event-os-1/image.jpg
+  title: Community Event
+  client: LBMG
+  service: OS
+- id:
+    name: PBP_Client Appreciation_FS_1
+    slug: pbp-client-appreciation-fs-1
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-1/image.png
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: PRIVATE_Private Dinner_FS_1
+    slug: private-private-dinner-fs-1
+  image: /src/assets/images/work/projects/private-private-dinner-fs-1/image.jpg
+  title: Private Dinner
+  client: PRIVATE
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_1
+    slug: shopify-offsite-fs-1
+  image: /src/assets/images/work/projects/shopify-offsite-fs-1/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_1
+    slug: tempo-community-event-pe-1
+  image: /src/assets/images/work/projects/tempo-community-event-pe-1/image.jpg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: BCSS_Awareness Event_FS_2
+    slug: bcss-awareness-event-fs-2
+  image: /src/assets/images/work/projects/bcss-awareness-event-fs-2/image.jpeg
+  title: Awareness Event
+  client: BCSS
+  service: FS
+- id:
+    name: EFRY_Annual General Meeting_FS_2
+    slug: efry-annual-general-meeting-fs-2
+  image: /src/assets/images/work/projects/efry-annual-general-meeting-fs-2/image.jpg
+  title: Annual General Meeting
+  client: EFRY
+  service: FS
+- id:
+    name: LBMG_Community Event_OS_2
+    slug: lbmg-community-event-os-2
+  image: /src/assets/images/work/projects/lbmg-community-event-os-2/image.jpg
+  title: Community Event
+  client: LBMG
+  service: OS
+- id:
+    name: PBP_Client Appreciation_FS_2
+    slug: pbp-client-appreciation-fs-2
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-2/image.jpg
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_2
+    slug: shopify-offsite-fs-2
+  image: /src/assets/images/work/projects/shopify-offsite-fs-2/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_2
+    slug: tempo-community-event-pe-2
+  image: /src/assets/images/work/projects/tempo-community-event-pe-2/image.jpeg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: EFRY_Awareness Event_PE_1
+    slug: efry-awareness-event-pe-1
+  image: /src/assets/images/work/projects/efry-awareness-event-pe-1/image.jpg
+  title: Awareness Event
+  client: EFRY
+  service: PE
+- id:
+    name: PBP_Client Appreciation_FS_3
+    slug: pbp-client-appreciation-fs-3
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-3/image.jpg
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_3
+    slug: shopify-offsite-fs-3
+  image: /src/assets/images/work/projects/shopify-offsite-fs-3/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_3
+    slug: tempo-community-event-pe-3
+  image: /src/assets/images/work/projects/tempo-community-event-pe-3/image.jpeg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: EFRY_Holiday Party_FS_1
+    slug: efry-holiday-party-fs-1
+  image: /src/assets/images/work/projects/efry-holiday-party-fs-1/image.jpg
+  title: Holiday Party
+  client: EFRY
+  service: FS
+- id:
+    name: PBP_Client Appreciation_FS_4
+    slug: pbp-client-appreciation-fs-4
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-4/image.jpg
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_4
+    slug: shopify-offsite-fs-4
+  image: /src/assets/images/work/projects/shopify-offsite-fs-4/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_4
+    slug: tempo-community-event-pe-4
+  image: /src/assets/images/work/projects/tempo-community-event-pe-4/image.jpg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: EFRY_Holiday Party_FS_2
+    slug: efry-holiday-party-fs-2
+  image: /src/assets/images/work/projects/efry-holiday-party-fs-2/image.jpg
+  title: Holiday Party
+  client: EFRY
+  service: FS
+- id:
+    name: PBP_Client Appreciation_FS_5
+    slug: pbp-client-appreciation-fs-5
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-5/image.jpg
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_5
+    slug: shopify-offsite-fs-5
+  image: /src/assets/images/work/projects/shopify-offsite-fs-5/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_5
+    slug: tempo-community-event-pe-5
+  image: /src/assets/images/work/projects/tempo-community-event-pe-5/image.jpg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: EFRY_Virtual AGM_VC_1
+    slug: efry-virtual-agm-vc-1
+  image: /src/assets/images/work/projects/efry-virtual-agm-vc-1/image.jpg
+  title: Virtual AGM
+  client: EFRY
+  service: VC
+- id:
+    name: PBP_Client Appreciation_FS_6
+    slug: pbp-client-appreciation-fs-6
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-6/image.jpg
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_6
+    slug: shopify-offsite-fs-6
+  image: /src/assets/images/work/projects/shopify-offsite-fs-6/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: TEMPO_Community Event_PE_6
+    slug: tempo-community-event-pe-6
+  image: /src/assets/images/work/projects/tempo-community-event-pe-6/image.jpeg
+  title: Community Event
+  client: TEMPO
+  service: PE
+- id:
+    name: EFRY_Virtual AGM_VC_2
+    slug: efry-virtual-agm-vc-2
+  image: /src/assets/images/work/projects/efry-virtual-agm-vc-2/image.png
+  title: Virtual AGM
+  client: EFRY
+  service: VC
+- id:
+    name: PBP_Client Appreciation_FS_7
+    slug: pbp-client-appreciation-fs-7
+  image: /src/assets/images/work/projects/pbp-client-appreciation-fs-7/image.png
+  title: Client Appreciation
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Offsite_FS_7
+    slug: shopify-offsite-fs-7
+  image: /src/assets/images/work/projects/shopify-offsite-fs-7/image.jpg
+  title: Offsite
+  client: SHOPIFY
+  service: FS
+- id:
+    name: EFRY_Virtual AGM_VC_3
+    slug: efry-virtual-agm-vc-3
+  image: /src/assets/images/work/projects/efry-virtual-agm-vc-3/image.png
+  title: Virtual AGM
+  client: EFRY
+  service: VC
+- id:
+    name: PBP_Trade Show Booth_FS_1
+    slug: pbp-trade-show-booth-fs-1
+  image: /src/assets/images/work/projects/pbp-trade-show-booth-fs-1/image.jpg
+  title: Trade Show Booth
+  client: PBP
+  service: FS
+- id:
+    name: SHOPIFY_Team Building_FS_1
+    slug: shopify-team-building-fs-1
+  image: /src/assets/images/work/projects/shopify-team-building-fs-1/image.jpg
+  title: Team Building
+  client: SHOPIFY
+  service: FS
+- id:
+    name: EFRY_Virtual AGM_VC_4
+    slug: efry-virtual-agm-vc-4
+  image: /src/assets/images/work/projects/efry-virtual-agm-vc-4/image.jpg
+  title: Virtual AGM
+  client: EFRY
+  service: VC
+- id:
+    name: PBP_Trade Show Booth_FS_2
+    slug: pbp-trade-show-booth-fs-2
+  image: /src/assets/images/work/projects/pbp-trade-show-booth-fs-2/image.jpg
+  title: Trade Show Booth
+  client: PBP
+  service: FS
+- id:
+    name: PBP_Trade Show Booth_FS_3
+    slug: pbp-trade-show-booth-fs-3
+  image: /src/assets/images/work/projects/pbp-trade-show-booth-fs-3/image.jpg
+  title: Trade Show Booth
+  client: PBP
+  service: FS
+- id:
+    name: PBP_Trade Show Booth_FS_4
+    slug: pbp-trade-show-booth-fs-4
+  image: /src/assets/images/work/projects/pbp-trade-show-booth-fs-4/image.jpg
+  title: Trade Show Booth
+  client: PBP
+  service: FS

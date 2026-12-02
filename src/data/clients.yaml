@@ -1,79 +1,83 @@
-# ============================================
-# CLIENTS
-# One entry per organization. This list powers:
-#   - the logo wall on the homepage (in this order)
-#   - the Corporate / Nonprofit / Community filters on the Work page
-#
-# code:   short code used at the start of photo file names (e.g. PBP_...)
-# name:   full name shown on the site
-# sector: Corporate, Nonprofit, Community or Private
-# logo:   file name in src/assets/images/logos/ (leave blank if no logo)
-#
-# To add a client: copy a block, change the values, upload the logo.
-# ============================================
+# CLIENTS — edit these in the site admin (/keystatic → Clients & logos).
+# Powers the homepage logo wall (in this order) and the Work page filters.
+# code: short code used to tag gallery photos (e.g. PBP)
 
 clients:
-  - code: SHOPIFY
+- name:
     name: Shopify
-    sector: Corporate
-    logo: shopify.png
-
-  - code: PBP
+    slug: shopify
+  code: SHOPIFY
+  sector: Corporate
+  logo: /src/assets/images/logos/clients/shopify/logo.png
+- name:
     name: PayByPhone
-    sector: Corporate
-    logo: paybyphone.png
-
-  - code: TED
+    slug: paybyphone
+  code: PBP
+  sector: Corporate
+  logo: /src/assets/images/logos/clients/paybyphone/logo.png
+- name:
     name: TED
-    sector: Corporate
-    logo: ted.png
-
-  - code: DELOITTE
+    slug: ted
+  code: TED
+  sector: Corporate
+  logo: /src/assets/images/logos/clients/ted/logo.png
+- name:
     name: Deloitte
-    sector: Corporate
-    logo: deloitte.png
-
-  - code: EFRY
+    slug: deloitte
+  code: DELOITTE
+  sector: Corporate
+  logo: /src/assets/images/logos/clients/deloitte/logo.png
+- name:
     name: Elizabeth Fry Toronto
-    sector: Nonprofit
-    logo: elizabeth-fry-toronto.png
-
-  - code: BCSS
+    slug: elizabeth-fry-toronto
+  code: EFRY
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/elizabeth-fry-toronto/logo.png
+- name:
     name: BC Schizophrenia Society
-    sector: Nonprofit
-    logo: bc-schizophrenia-society.png
-
-  - code: CANFAR
+    slug: bc-schizophrenia-society
+  code: BCSS
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/bc-schizophrenia-society/logo.png
+- name:
     name: Canadian Foundation for AIDS Research
-    sector: Nonprofit
-    logo: canfar.png
-
-  - code: RPFF
+    slug: canadian-foundation-for-aids-research
+  code: CANFAR
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/canadian-foundation-for-aids-research/logo.png
+- name:
     name: Regent Park Film Festival
-    sector: Nonprofit
-    logo: regent-park-film-festival.png
-
-  - code: LBMG
+    slug: regent-park-film-festival
+  code: RPFF
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/regent-park-film-festival/logo.png
+- name:
     name: LBMG
-    sector: Corporate
-    logo: lbmg.png
-
-  - code: TEMPO
+    slug: lbmg
+  code: LBMG
+  sector: Corporate
+  logo: /src/assets/images/logos/clients/lbmg/logo.png
+- name:
     name: Tempo
-    sector: Community
-    logo: tempo.png
-
-  - code: DIGNITY
+    slug: tempo
+  code: TEMPO
+  sector: Community
+  logo: /src/assets/images/logos/clients/tempo/logo.png
+- name:
     name: Dignity Seniors Society
-    sector: Nonprofit
-    logo: dignity-seniors-society.png
-
-  - code: DPNCHC
+    slug: dignity-seniors-society
+  code: DIGNITY
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/dignity-seniors-society/logo.png
+- name:
     name: Davenport-Perth Neighbourhood and Community Health Centre
-    sector: Nonprofit
-    logo: davenport-perth.png
-
-  - code: PRIVATE
+    slug: davenport-perth-neighbourhood-and-community-health-centre
+  code: DPNCHC
+  sector: Nonprofit
+  logo: /src/assets/images/logos/clients/davenport-perth-neighbourhood-and-community-health-centre/logo.png
+- name:
     name: Private client
-    sector: Private
-    logo:
+    slug: private-client
+  code: PRIVATE
+  sector: Private
+  logo: null

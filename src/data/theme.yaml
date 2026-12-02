@@ -1,0 +1,12 @@
+# THEME COLOURS — edit these in the site admin (/keystatic → Theme colours).
+# Each one becomes a CSS variable (--ink, --paper …) used across the site.
+
+ink: '#212121'
+paper: '#f6f4f0'
+white: '#ffffff'
+muted: '#6a6a6a'
+line: '#e2ded7'
+yellow: '#fffa64'
+lime: '#d1f48c'
+pink: '#fe7e5e'
+sky: '#e7f1ff'
